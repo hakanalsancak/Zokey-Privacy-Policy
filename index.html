@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Zokey – Privacy Policy</title>
+    <meta
+      name="description"
+      content="Privacy Policy for Zokey, an iOS mobile application developed by Alsancar Ltd."
+    />
+    <meta name="robots" content="index,follow" />
+    <!-- Favicon: place favicon.ico next to this file -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #050816;
+        --bg-elevated: #0f172a;
+        --bg-soft: rgba(15, 23, 42, 0.85);
+        --accent: #22d3ee;
+        --accent-soft: rgba(34, 211, 238, 0.16);
+        --accent-strong: rgba(34, 211, 238, 0.85);
+        --text-main: #e5e7eb;
+        --text-muted: #9ca3af;
+        --border-subtle: rgba(148, 163, 184, 0.35);
+        --shadow-soft: 0 20px 70px rgba(15, 23, 42, 0.9);
+        --radius-lg: 20px;
+        --radius-pill: 999px;
+        --max-width: 880px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+          "Segoe UI", sans-serif;
+        background: radial-gradient(circle at top, #0b1120, #020617 55%, #000 90%);
+        color: var(--text-main);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: stretch;
+        justify-content: center;
+        padding: 32px 16px;
+      }
+
+      .page {
+        width: 100%;
+        max-width: 1120px;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+      }
+
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .logo {
+        width: 40px;
+        height: 40px;
+        border-radius: 14px;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(15, 23, 42, 0.95);
+        box-shadow: 0 14px 40px rgba(15, 23, 42, 0.9);
+      }
+
+      .logo img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        display: block;
+      }
+
+      .brand-text h1 {
+        margin: 0;
+        font-size: 24px;
+        letter-spacing: 0.03em;
+      }
+
+      .brand-text p {
+        margin: 2px 0 0;
+        font-size: 13px;
+        color: var(--text-muted);
+      }
+
+      .meta-chip {
+        padding: 8px 14px;
+        border-radius: var(--radius-pill);
+        border: 1px solid var(--border-subtle);
+        background: linear-gradient(
+          135deg,
+          rgba(15, 23, 42, 0.9),
+          rgba(15, 23, 42, 0.55)
+        );
+        color: var(--text-muted);
+        font-size: 12px;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        white-space: nowrap;
+      }
+
+      .meta-dot {
+        width: 6px;
+        height: 6px;
+        border-radius: 999px;
+        background: var(--accent);
+        box-shadow: 0 0 0 4px var(--accent-soft);
+      }
+
+      main {
+        background: linear-gradient(
+          145deg,
+          rgba(15, 23, 42, 0.96),
+          rgba(2, 6, 23, 0.98)
+        );
+        border-radius: var(--radius-lg);
+        border: 1px solid rgba(148, 163, 184, 0.5);
+        box-shadow: var(--shadow-soft);
+        padding: 26px 24px 24px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      main::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          circle at top right,
+          rgba(34, 211, 238, 0.18),
+          transparent 55%
+        );
+        opacity: 0.75;
+        pointer-events: none;
+      }
+
+      .content-inner {
+        position: relative;
+        z-index: 1;
+        max-width: var(--max-width);
+      }
+
+      .intro {
+        margin-bottom: 20px;
+        padding-bottom: 16px;
+        border-bottom: 1px solid rgba(148, 163, 184, 0.45);
+      }
+
+      .intro h2 {
+        margin: 0 0 8px;
+        font-size: 20px;
+        letter-spacing: 0.02em;
+      }
+
+      .intro p {
+        margin: 0 0 4px;
+        font-size: 14px;
+        color: var(--text-muted);
+      }
+
+      .intro p strong {
+        color: var(--accent-strong);
+        font-weight: 600;
+      }
+
+      .pill-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 10px;
+      }
+
+      .pill {
+        padding: 6px 11px;
+        border-radius: var(--radius-pill);
+        border: 1px solid rgba(148, 163, 184, 0.45);
+        background: radial-gradient(
+          circle at top left,
+          rgba(34, 211, 238, 0.12),
+          rgba(15, 23, 42, 0.9)
+        );
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: var(--text-muted);
+      }
+
+      .policy {
+        font-size: 14px;
+        line-height: 1.7;
+        color: var(--text-main);
+      }
+
+      .policy h3 {
+        font-size: 15px;
+        margin: 18px 0 6px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .policy h3 span {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 20px;
+        height: 20px;
+        border-radius: 999px;
+        border: 1px solid rgba(148, 163, 184, 0.7);
+        font-size: 11px;
+        color: var(--text-muted);
+        background: radial-gradient(
+          circle at top,
+          rgba(34, 211, 238, 0.2),
+          rgba(15, 23, 42, 0.95)
+        );
+      }
+
+      .policy p {
+        margin: 0 0 10px;
+        color: var(--text-muted);
+      }
+
+      .policy ul {
+        margin: 0 0 10px 1.1em;
+        padding: 0;
+        color: var(--text-muted);
+      }
+
+      .policy li {
+        margin-bottom: 4px;
+      }
+
+      .highlight-box {
+        margin-top: 16px;
+        border-radius: 16px;
+        border: 1px solid rgba(34, 211, 238, 0.4);
+        background: linear-gradient(
+          135deg,
+          rgba(15, 23, 42, 0.95),
+          rgba(8, 47, 73, 0.95)
+        );
+        padding: 12px 14px;
+        font-size: 13px;
+        color: var(--text-main);
+      }
+
+      .highlight-label {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.16em;
+        color: var(--accent);
+        margin-bottom: 4px;
+      }
+
+      .highlight-box p {
+        margin: 0;
+        color: #e5e7eb;
+      }
+
+      footer {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        font-size: 12px;
+        color: var(--text-muted);
+        padding: 2px 2px 0;
+      }
+
+      footer a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      footer a:hover,
+      footer a:focus-visible {
+        text-decoration: underline;
+      }
+
+      .footer-company {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .dot {
+        width: 4px;
+        height: 4px;
+        border-radius: 999px;
+        background: rgba(148, 163, 184, 0.8);
+      }
+
+      @media (max-width: 720px) {
+        body {
+          padding: 20px 14px;
+        }
+
+        header {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+
+        main {
+          padding: 20px 16px 18px;
+        }
+
+        .brand-text h1 {
+          font-size: 22px;
+        }
+
+        .intro h2 {
+          font-size: 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header>
+        <div class="brand">
+          <div class="logo">
+            <img src="zokey-logo.png" alt="Zokey logo" />
+          </div>
+          <div class="brand-text">
+            <h1>Zokey</h1>
+            <p>Privacy Policy for the Zokey iOS application</p>
+          </div>
+        </div>
+        <div class="meta-chip">
+          <span class="meta-dot" aria-hidden="true"></span>
+          <span>Last updated: February 23, 2026</span>
+        </div>
+      </header>
+
+      <main>
+        <div class="content-inner">
+          <section class="intro" aria-labelledby="policy-title">
+            <h2 id="policy-title">Zokey Privacy Policy</h2>
+            <p>
+              Zokey ("we", "our", or "the app") is developed by
+              <strong>Alsancar Ltd</strong>. This Privacy Policy explains how we
+              collect, use, and protect your information when you use our mobile
+              application.
+            </p>
+            <div class="pill-row" aria-hidden="true">
+              <div class="pill">No personal contact data</div>
+              <div class="pill">No payment details</div>
+              <div class="pill">Secure HTTPS</div>
+            </div>
+          </section>
+
+          <section class="policy" aria-label="Detailed privacy policy">
+            <h3><span>1</span> Information We Collect</h3>
+            <p>We collect the following information:</p>
+            <ul>
+              <li>
+                <strong>Device Identifier</strong>: An anonymous identifier
+                generated by your device, used to manage your session and app
+                functionality. This is not linked to your personal identity.
+              </li>
+              <li>
+                <strong>Region and Currency</strong>: Your general region (UK or
+                US) and preferred currency, detected automatically to display
+                relevant product recommendations.
+              </li>
+              <li>
+                <strong>Product Searches</strong>: The categories,
+                subcategories, and product types you select within the app, used
+                to provide you with relevant product recommendations.
+              </li>
+            </ul>
+
+            <h3><span>2</span> Information We Do Not Collect</h3>
+            <p>We do not collect:</p>
+            <ul>
+              <li>Your name, email address, or phone number</li>
+              <li>Your location (GPS or precise location)</li>
+              <li>Photos, contacts, or any files from your device</li>
+              <li>Payment or financial information</li>
+              <li>Health, fitness, or biometric data</li>
+            </ul>
+
+            <h3><span>3</span> How We Use Your Information</h3>
+            <p>We use the collected information solely to:</p>
+            <ul>
+              <li>
+                Provide personalised product recommendations based on your
+                selections
+              </li>
+              <li>Maintain your session within the app</li>
+              <li>Display prices in your local currency</li>
+            </ul>
+
+            <h3><span>4</span> Third-Party Services</h3>
+            <p>
+              Our app contains affiliate links to Amazon. When you tap
+              <strong>"View on Amazon"</strong>, you will be redirected to the
+              Amazon website. Amazon has its own privacy policy, and we
+              encourage you to review it. We do not share any of your personal
+              data with Amazon or any other third party.
+            </p>
+
+            <h3><span>5</span> Data Storage and Security</h3>
+            <ul>
+              <li>
+                Your anonymous device identifier and search preferences are
+                stored securely on our servers.
+              </li>
+              <li>We do not store any personally identifiable information.</li>
+              <li>
+                All communication between the app and our servers is encrypted
+                using HTTPS.
+              </li>
+            </ul>
+
+            <h3><span>6</span> Data Retention</h3>
+            <ul>
+              <li>Session data is retained for the duration of your use of the app.</li>
+              <li>
+                Search data may be cached temporarily (up to 1 hour) to improve
+                performance.
+              </li>
+              <li>
+                You can reset your data at any time by deleting and
+                reinstalling the app.
+              </li>
+            </ul>
+
+            <h3><span>7</span> Children&apos;s Privacy</h3>
+            <p>
+              Our app does not knowingly collect information from children under
+              the age of 13. The app is a general-purpose product recommendation
+              tool and does not target children.
+            </p>
+
+            <h3><span>8</span> Your Rights</h3>
+            <p>You have the right to:</p>
+            <ul>
+              <li>Access the data we hold about you</li>
+              <li>Request deletion of your data by contacting us</li>
+              <li>Opt out of data collection by discontinuing use of the app</li>
+            </ul>
+
+            <h3><span>9</span> Changes to This Policy</h3>
+            <p>
+              We may update this Privacy Policy from time to time. Any changes
+              will be reflected on this page with an updated
+              <strong>"Last updated"</strong> date.
+            </p>
+
+            <h3><span>10</span> Contact Us</h3>
+            <p>
+              If you have any questions about this Privacy Policy, please
+              contact us at:
+            </p>
+            <p>
+              Email:
+              <a href="mailto:contact@alsancar.co.uk">contact@alsancar.co.uk</a>
+            </p>
+          </section>
+
+          <div class="highlight-box" aria-label="Key privacy facts">
+            <div class="highlight-label">Key facts</div>
+            <p>
+              Zokey does not collect personal contact details, payment
+              information, or sensitive health data. Your usage data is used
+              only to power product recommendations and is transmitted over
+              secure HTTPS connections.
+            </p>
+          </div>
+        </div>
+      </main>
+
+      <footer>
+        <div class="footer-company">
+          <span>&copy; 2026 Alsancar Ltd.</span>
+          <span class="dot" aria-hidden="true"></span>
+          <span>Zokey Privacy Policy</span>
+        </div>
+        <div>Designed for transparency and compliance.</div>
+      </footer>
+    </div>
+  </body>
+</html>
+
